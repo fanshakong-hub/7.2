@@ -1,0 +1,71 @@
+.skills { padding: 100px 0; }
+
+.skills__header { padding-left: 300px; margin-bottom: 60px; }
+
+.skills__merged-card {
+  max-width: 720px;
+  margin: 0 auto;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 60px 48px 40px;
+  min-height: 480px;
+}
+
+
+
+.skills__step-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  min-height: 280px;
+  text-align: center;
+  padding-top: 8px;
+}
+
+.skills__step-index {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent);
+  letter-spacing: 1px;
+  opacity: 0.6;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.skills__step-title {
+  font-size: 25px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: -12px 0 6px;
+}
+
+.skills__step-desc {
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.skills__step-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.skills__step-tag {
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 100px;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  background: var(--bg-secondary);
+}
+
+.skills__merged-card:hover {
+  border-color: var(--accent-dim);
+}

@@ -1,0 +1,17 @@
+
+/* Glow edge at panel top */
+.ag__panel::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: linear-gradient(180deg, 
+    rgba(196, 74, 74, 0.15) 0%, 
+    rgba(196, 74, 74, 0.05) 40%, 
+    transparent 100%
+  );
+  pointer-events: none;
+  z-index: 5;
+}

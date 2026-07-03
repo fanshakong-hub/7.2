@@ -1,0 +1,115 @@
+﻿.outer-container {
+  display: flex;
+  min-height: 100%;
+  flex: 1 1 0%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0.5rem;
+}
+
+.step-circle-container {
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 28rem;
+  border-radius: 1.5rem;
+}
+
+.step-indicator-row {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  padding: 2rem 1rem 0;
+}
+
+.step-content-default {
+  position: relative;
+  overflow: hidden;
+}
+
+.step-default {
+  padding: 0 1rem 0.5rem;
+}
+
+
+
+.footer-container {
+  padding: 0 1rem 1rem;
+}
+
+.footer-nav {
+  margin-top: 2rem;
+  display: flex;
+}
+
+.footer-nav.spread { justify-content: space-between; }
+.footer-nav.end { justify-content: flex-end; }
+
+.back-button {
+  transition: all 350ms;
+  border-radius: 0.25rem;
+  padding: 0.25rem 0.5rem;
+  color: #a3a3a3;
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 11px;
+}
+
+.back-button:hover { color: #52525b; }
+.back-button.inactive { pointer-events: none; opacity: 0.5; }
+
+.next-button {
+  transition: all 350ms;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background-color: #c44a4a;
+  color: #fff;
+  font-weight: 500;
+  font-size: 11px;
+  padding: 0.25rem 0.75rem;
+  cursor: pointer;
+  border: none;
+  letter-spacing: -0.025em;
+}
+
+.next-button:hover { background-color: #b03e3e; }
+
+.step-indicator { position: relative; cursor: pointer; outline: none; }
+
+.step-indicator-inner {
+  display: flex;
+  height: 1.5rem;
+  width: 1.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  font-weight: 600;
+}
+
+.active-dot {
+  height: 0.5rem;
+  width: 0.5rem;
+  border-radius: 9999px;
+  background-color: #fff;
+}
+
+.step-number { font-size: 0.7rem; }
+
+.step-connector {
+  position: relative;
+  margin-left: 0.25rem;
+  margin-right: 0.25rem;
+  height: 0.125rem;
+  flex: 1;
+  overflow: hidden;
+  border-radius: 0.25rem;
+  background-color: #e0e0e0;
+}
+
+.step-connector-inner { position: absolute; left: 0; top: 0; height: 100%; }
+
+.check-icon { height: 0.75rem; width: 0.75rem; color: #fff; }
